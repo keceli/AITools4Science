@@ -21,6 +21,7 @@ A curated collection of AI-powered tools designed to enhance scientific research
 | [Semantic Scholar](https://www.semanticscholar.org) | ML-based academic search engine | Semantic search; TLDR summaries; citation analysis | Non-profit (Free) | Free for all users |
 | [Undermind](https://undermind.ai ) | AI-powered research assistant | Paper analysis; citation management; research summaries; collaboration tools | Proprietary (freemium) | Free tier; Pro plans available |
 | [scite.ai](https://scite.ai) | AI-powered citation analysis platform | Smart Citations; AI assistant; browser integrations | Proprietary (free & paid) | Free basic features; premium plans available |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | Freemium |
 
 ## Coding and Software Development Tools
 
